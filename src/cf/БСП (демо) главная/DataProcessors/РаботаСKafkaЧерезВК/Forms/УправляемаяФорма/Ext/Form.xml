@@ -1,0 +1,1225 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСохранитьНастройки" id="224">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СохранитьНастройки</CommandName>
+				<ExtendedTooltip name="ФормаСохранитьНастройкиРасширеннаяПодсказка" id="225"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницы" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="40"/>
+			<ChildItems>
+				<Page name="ГруппаЧтение" id="41">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Чтение</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа чтение</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаЧтениеРасширеннаяПодсказка" id="42"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЧтениеГоризонт" id="128">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа чтение горизонт</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа чтение горизонт</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЧтениеГоризонтРасширеннаяПодсказка" id="129"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЧтениеЛево" id="118">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа чтение лево</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа чтение лево</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЧтениеЛевоРасширеннаяПодсказка" id="119"/>
+									<ChildItems>
+										<Table name="Чтение_НастройкиГлобальные" id="1">
+											<Representation>List</Representation>
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<Height>2</Height>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>Чтение_НастройкиГлобальные</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="Чтение_НастройкиГлобальныеКонтекстноеМеню" id="2"/>
+											<AutoCommandBar name="Чтение_НастройкиГлобальныеКоманднаяПанель" id="3"/>
+											<ExtendedTooltip name="Чтение_НастройкиГлобальныеРасширеннаяПодсказка" id="4"/>
+											<SearchStringAddition name="Чтение_НастройкиГлобальныеСтрокаПоиска" id="5">
+												<AdditionSource>
+													<Item>Чтение_НастройкиГлобальные</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Чтение_НастройкиГлобальныеСтрокаПоискаКонтекстноеМеню" id="6"/>
+												<ExtendedTooltip name="Чтение_НастройкиГлобальныеСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="Чтение_НастройкиГлобальныеСостояниеПросмотра" id="8">
+												<AdditionSource>
+													<Item>Чтение_НастройкиГлобальные</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Чтение_НастройкиГлобальныеСостояниеПросмотраКонтекстноеМеню" id="9"/>
+												<ExtendedTooltip name="Чтение_НастройкиГлобальныеСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="Чтение_НастройкиГлобальныеУправлениеПоиском" id="11">
+												<AdditionSource>
+													<Item>Чтение_НастройкиГлобальные</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="Чтение_НастройкиГлобальныеУправлениеПоискомКонтекстноеМеню" id="12"/>
+												<ExtendedTooltip name="Чтение_НастройкиГлобальныеУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="Чтение_НастройкиГлобальныеKey" id="14">
+													<DataPath>Чтение_НастройкиГлобальные.Key</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Чтение_НастройкиГлобальныеKeyКонтекстноеМеню" id="15"/>
+													<ExtendedTooltip name="Чтение_НастройкиГлобальныеKeyРасширеннаяПодсказка" id="16"/>
+												</InputField>
+												<InputField name="Чтение_НастройкиГлобальныеValue" id="17">
+													<DataPath>Чтение_НастройкиГлобальные.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Чтение_НастройкиГлобальныеValueКонтекстноеМеню" id="18"/>
+													<ExtendedTooltip name="Чтение_НастройкиГлобальныеValueРасширеннаяПодсказка" id="19"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+										<Table name="Чтение_НастройкиТопика" id="20">
+											<Representation>List</Representation>
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<Height>2</Height>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>Чтение_НастройкиТопика</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="Чтение_НастройкиТопикаКонтекстноеМеню" id="21"/>
+											<AutoCommandBar name="Чтение_НастройкиТопикаКоманднаяПанель" id="22"/>
+											<ExtendedTooltip name="Чтение_НастройкиТопикаРасширеннаяПодсказка" id="23"/>
+											<SearchStringAddition name="Чтение_НастройкиТопикаСтрокаПоиска" id="24">
+												<AdditionSource>
+													<Item>Чтение_НастройкиТопика</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Чтение_НастройкиТопикаСтрокаПоискаКонтекстноеМеню" id="25"/>
+												<ExtendedTooltip name="Чтение_НастройкиТопикаСтрокаПоискаРасширеннаяПодсказка" id="26"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="Чтение_НастройкиТопикаСостояниеПросмотра" id="27">
+												<AdditionSource>
+													<Item>Чтение_НастройкиТопика</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Чтение_НастройкиТопикаСостояниеПросмотраКонтекстноеМеню" id="28"/>
+												<ExtendedTooltip name="Чтение_НастройкиТопикаСостояниеПросмотраРасширеннаяПодсказка" id="29"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="Чтение_НастройкиТопикаУправлениеПоиском" id="30">
+												<AdditionSource>
+													<Item>Чтение_НастройкиТопика</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="Чтение_НастройкиТопикаУправлениеПоискомКонтекстноеМеню" id="31"/>
+												<ExtendedTooltip name="Чтение_НастройкиТопикаУправлениеПоискомРасширеннаяПодсказка" id="32"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="Чтение_НастройкиТопикаKey" id="33">
+													<DataPath>Чтение_НастройкиТопика.Key</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Чтение_НастройкиТопикаKeyКонтекстноеМеню" id="34"/>
+													<ExtendedTooltip name="Чтение_НастройкиТопикаKeyРасширеннаяПодсказка" id="35"/>
+												</InputField>
+												<InputField name="Чтение_НастройкиТопикаValue" id="36">
+													<DataPath>Чтение_НастройкиТопика.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Чтение_НастройкиТопикаValueКонтекстноеМеню" id="37"/>
+													<ExtendedTooltip name="Чтение_НастройкиТопикаValueРасширеннаяПодсказка" id="38"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+										<RadioButtonField name="ПодпискаТопики_Чтение" id="205">
+											<DataPath>ПодпискаТопики_Чтение</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подписка</v8:content>
+												</v8:item>
+											</Title>
+											<RadioButtonType>Auto</RadioButtonType>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Разделы</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:decimal">0</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Топики</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:decimal">1</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="ПодпискаТопики_ЧтениеКонтекстноеМеню" id="206"/>
+											<ExtendedTooltip name="ПодпискаТопики_ЧтениеРасширеннаяПодсказка" id="207"/>
+											<Events>
+												<Event name="OnChange">ПодпискаТопики_ЧтениеПриИзменении</Event>
+											</Events>
+										</RadioButtonField>
+										<Table name="тзТопики_Чтение" id="208">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>тзТопики_Чтение</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="тзТопики_ЧтениеКонтекстноеМеню" id="209"/>
+											<AutoCommandBar name="тзТопики_ЧтениеКоманднаяПанель" id="210"/>
+											<ExtendedTooltip name="тзТопики_ЧтениеРасширеннаяПодсказка" id="211"/>
+											<SearchStringAddition name="тзТопики_ЧтениеСтрокаПоиска" id="212">
+												<AdditionSource>
+													<Item>тзТопики_Чтение</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="тзТопики_ЧтениеСтрокаПоискаКонтекстноеМеню" id="213"/>
+												<ExtendedTooltip name="тзТопики_ЧтениеСтрокаПоискаРасширеннаяПодсказка" id="214"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="тзТопики_ЧтениеСостояниеПросмотра" id="215">
+												<AdditionSource>
+													<Item>тзТопики_Чтение</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="тзТопики_ЧтениеСостояниеПросмотраКонтекстноеМеню" id="216"/>
+												<ExtendedTooltip name="тзТопики_ЧтениеСостояниеПросмотраРасширеннаяПодсказка" id="217"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="тзТопики_ЧтениеУправлениеПоиском" id="218">
+												<AdditionSource>
+													<Item>тзТопики_Чтение</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="тзТопики_ЧтениеУправлениеПоискомКонтекстноеМеню" id="219"/>
+												<ExtendedTooltip name="тзТопики_ЧтениеУправлениеПоискомРасширеннаяПодсказка" id="220"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="тзТопики_ЧтениеTopic" id="221">
+													<DataPath>тзТопики_Чтение.Topic</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="тзТопики_ЧтениеTopicКонтекстноеМеню" id="222"/>
+													<ExtendedTooltip name="тзТопики_ЧтениеTopicРасширеннаяПодсказка" id="223"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+										<Table name="тзТопикиРазделы_Чтение" id="181">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>тзТопикиРазделы_Чтение</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="тзТопикиРазделы_ЧтениеКонтекстноеМеню" id="182"/>
+											<AutoCommandBar name="тзТопикиРазделы_ЧтениеКоманднаяПанель" id="183"/>
+											<ExtendedTooltip name="тзТопикиРазделы_ЧтениеРасширеннаяПодсказка" id="184"/>
+											<SearchStringAddition name="тзТопикиРазделы_ЧтениеСтрокаПоиска" id="185">
+												<AdditionSource>
+													<Item>тзТопикиРазделы_Чтение</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="тзТопикиРазделы_ЧтениеСтрокаПоискаКонтекстноеМеню" id="186"/>
+												<ExtendedTooltip name="тзТопикиРазделы_ЧтениеСтрокаПоискаРасширеннаяПодсказка" id="187"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="тзТопикиРазделы_ЧтениеСостояниеПросмотра" id="188">
+												<AdditionSource>
+													<Item>тзТопикиРазделы_Чтение</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="тзТопикиРазделы_ЧтениеСостояниеПросмотраКонтекстноеМеню" id="189"/>
+												<ExtendedTooltip name="тзТопикиРазделы_ЧтениеСостояниеПросмотраРасширеннаяПодсказка" id="190"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="тзТопикиРазделы_ЧтениеУправлениеПоиском" id="191">
+												<AdditionSource>
+													<Item>тзТопикиРазделы_Чтение</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="тзТопикиРазделы_ЧтениеУправлениеПоискомКонтекстноеМеню" id="192"/>
+												<ExtendedTooltip name="тзТопикиРазделы_ЧтениеУправлениеПоискомРасширеннаяПодсказка" id="193"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="тзТопикиРазделы_ЧтениеTopic" id="194">
+													<DataPath>тзТопикиРазделы_Чтение.Topic</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="тзТопикиРазделы_ЧтениеTopicКонтекстноеМеню" id="195"/>
+													<ExtendedTooltip name="тзТопикиРазделы_ЧтениеTopicРасширеннаяПодсказка" id="196"/>
+												</InputField>
+												<InputField name="тзТопикиРазделы_ЧтениеOffset" id="197">
+													<DataPath>тзТопикиРазделы_Чтение.Offset</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="тзТопикиРазделы_ЧтениеOffsetКонтекстноеМеню" id="198"/>
+													<ExtendedTooltip name="тзТопикиРазделы_ЧтениеOffsetРасширеннаяПодсказка" id="199"/>
+												</InputField>
+												<InputField name="тзТопикиРазделы_ЧтениеPartition" id="200">
+													<DataPath>тзТопикиРазделы_Чтение.Partition</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="тзТопикиРазделы_ЧтениеPartitionКонтекстноеМеню" id="201"/>
+													<ExtendedTooltip name="тзТопикиРазделы_ЧтениеPartitionРасширеннаяПодсказка" id="202"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаЧтениеПраво" id="120">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа чтение право</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа чтение право</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЧтениеПравоРасширеннаяПодсказка" id="121"/>
+									<ChildItems>
+										<CommandBar name="ГруппаКомандыЧтение" id="130">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа команды чтение</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа команды чтение</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаКомандыЧтениеРасширеннаяПодсказка" id="131"/>
+											<ChildItems>
+												<Button name="ПолучитьЗаявки" id="203">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ПолучитьЗаявки</CommandName>
+													<ExtendedTooltip name="ПолучитьЗаявкиРасширеннаяПодсказка" id="204"/>
+												</Button>
+											</ChildItems>
+										</CommandBar>
+										<InputField name="GroupID_Чтение" id="122">
+											<DataPath>GroupID_Чтение</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="GroupID_ЧтениеКонтекстноеМеню" id="123"/>
+											<ExtendedTooltip name="GroupID_ЧтениеРасширеннаяПодсказка" id="124"/>
+										</InputField>
+										<InputField name="Адрес_Чтение" id="125">
+											<DataPath>Адрес_Чтение</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="Адрес_ЧтениеКонтекстноеМеню" id="126"/>
+											<ExtendedTooltip name="Адрес_ЧтениеРасширеннаяПодсказка" id="127"/>
+										</InputField>
+										<InputField name="чслТаймаутПоУмолчанию" id="175">
+											<DataPath>чслТаймаутПоУмолчанию</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="чслТаймаутПоУмолчаниюКонтекстноеМеню" id="176"/>
+											<ExtendedTooltip name="чслТаймаутПоУмолчаниюРасширеннаяПодсказка" id="177"/>
+										</InputField>
+										<InputField name="чслПрочитатьКоличество_Чтение" id="178">
+											<DataPath>чслПрочитатьКоличество_Чтение</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="чслПрочитатьКоличество_ЧтениеКонтекстноеМеню" id="179"/>
+											<ExtendedTooltip name="чслПрочитатьКоличество_ЧтениеРасширеннаяПодсказка" id="180"/>
+										</InputField>
+										<Table name="тзДанные_Чтение" id="154">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>тзДанные_Чтение</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="тзДанные_ЧтениеКонтекстноеМеню" id="155"/>
+											<AutoCommandBar name="тзДанные_ЧтениеКоманднаяПанель" id="156"/>
+											<ExtendedTooltip name="тзДанные_ЧтениеРасширеннаяПодсказка" id="157"/>
+											<SearchStringAddition name="тзДанные_ЧтениеСтрокаПоиска" id="158">
+												<AdditionSource>
+													<Item>тзДанные_Чтение</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="тзДанные_ЧтениеСтрокаПоискаКонтекстноеМеню" id="159"/>
+												<ExtendedTooltip name="тзДанные_ЧтениеСтрокаПоискаРасширеннаяПодсказка" id="160"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="тзДанные_ЧтениеСостояниеПросмотра" id="161">
+												<AdditionSource>
+													<Item>тзДанные_Чтение</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="тзДанные_ЧтениеСостояниеПросмотраКонтекстноеМеню" id="162"/>
+												<ExtendedTooltip name="тзДанные_ЧтениеСостояниеПросмотраРасширеннаяПодсказка" id="163"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="тзДанные_ЧтениеУправлениеПоиском" id="164">
+												<AdditionSource>
+													<Item>тзДанные_Чтение</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="тзДанные_ЧтениеУправлениеПоискомКонтекстноеМеню" id="165"/>
+												<ExtendedTooltip name="тзДанные_ЧтениеУправлениеПоискомРасширеннаяПодсказка" id="166"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="тзДанные_ЧтениеKey" id="167">
+													<DataPath>тзДанные_Чтение.Key</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="тзДанные_ЧтениеKeyКонтекстноеМеню" id="168"/>
+													<ExtendedTooltip name="тзДанные_ЧтениеKeyРасширеннаяПодсказка" id="169"/>
+												</InputField>
+												<InputField name="тзДанные_ЧтениеValue" id="170">
+													<DataPath>тзДанные_Чтение.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="тзДанные_ЧтениеValueКонтекстноеМеню" id="171"/>
+													<ExtendedTooltip name="тзДанные_ЧтениеValueРасширеннаяПодсказка" id="172"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаЗапись" id="43">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запись</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа запись</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаЗаписьРасширеннаяПодсказка" id="44"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЗаписьГоризонт" id="134">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа запись горизонт</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа запись горизонт</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЗаписьГоризонтРасширеннаяПодсказка" id="135"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗаписьЛево" id="136">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запись лево</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запись лево</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗаписьЛевоРасширеннаяПодсказка" id="137"/>
+									<ChildItems>
+										<Table name="Запись_НастройкиГлобальные" id="83">
+											<Representation>List</Representation>
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>Запись_НастройкиГлобальные</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="Запись_НастройкиГлобальныеКонтекстноеМеню" id="84"/>
+											<AutoCommandBar name="Запись_НастройкиГлобальныеКоманднаяПанель" id="85"/>
+											<ExtendedTooltip name="Запись_НастройкиГлобальныеРасширеннаяПодсказка" id="86"/>
+											<SearchStringAddition name="Запись_НастройкиГлобальныеСтрокаПоиска" id="87">
+												<AdditionSource>
+													<Item>Запись_НастройкиГлобальные</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Запись_НастройкиГлобальныеСтрокаПоискаКонтекстноеМеню" id="88"/>
+												<ExtendedTooltip name="Запись_НастройкиГлобальныеСтрокаПоискаРасширеннаяПодсказка" id="89"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="Запись_НастройкиГлобальныеСостояниеПросмотра" id="90">
+												<AdditionSource>
+													<Item>Запись_НастройкиГлобальные</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Запись_НастройкиГлобальныеСостояниеПросмотраКонтекстноеМеню" id="91"/>
+												<ExtendedTooltip name="Запись_НастройкиГлобальныеСостояниеПросмотраРасширеннаяПодсказка" id="92"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="Запись_НастройкиГлобальныеУправлениеПоиском" id="93">
+												<AdditionSource>
+													<Item>Запись_НастройкиГлобальные</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="Запись_НастройкиГлобальныеУправлениеПоискомКонтекстноеМеню" id="94"/>
+												<ExtendedTooltip name="Запись_НастройкиГлобальныеУправлениеПоискомРасширеннаяПодсказка" id="95"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="Запись_НастройкиГлобальныеKey" id="96">
+													<DataPath>Запись_НастройкиГлобальные.Key</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Запись_НастройкиГлобальныеKeyКонтекстноеМеню" id="97"/>
+													<ExtendedTooltip name="Запись_НастройкиГлобальныеKeyРасширеннаяПодсказка" id="98"/>
+												</InputField>
+												<InputField name="Запись_НастройкиГлобальныеValue" id="99">
+													<DataPath>Запись_НастройкиГлобальные.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Запись_НастройкиГлобальныеValueКонтекстноеМеню" id="100"/>
+													<ExtendedTooltip name="Запись_НастройкиГлобальныеValueРасширеннаяПодсказка" id="101"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+										<Table name="Запись_НастройкиТопика" id="64">
+											<Representation>List</Representation>
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<HeightControlVariant>UseContentHeight</HeightControlVariant>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>Запись_НастройкиТопика</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="Запись_НастройкиТопикаКонтекстноеМеню" id="65"/>
+											<AutoCommandBar name="Запись_НастройкиТопикаКоманднаяПанель" id="66"/>
+											<ExtendedTooltip name="Запись_НастройкиТопикаРасширеннаяПодсказка" id="67"/>
+											<SearchStringAddition name="Запись_НастройкиТопикаСтрокаПоиска" id="68">
+												<AdditionSource>
+													<Item>Запись_НастройкиТопика</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Запись_НастройкиТопикаСтрокаПоискаКонтекстноеМеню" id="69"/>
+												<ExtendedTooltip name="Запись_НастройкиТопикаСтрокаПоискаРасширеннаяПодсказка" id="70"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="Запись_НастройкиТопикаСостояниеПросмотра" id="71">
+												<AdditionSource>
+													<Item>Запись_НастройкиТопика</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Запись_НастройкиТопикаСостояниеПросмотраКонтекстноеМеню" id="72"/>
+												<ExtendedTooltip name="Запись_НастройкиТопикаСостояниеПросмотраРасширеннаяПодсказка" id="73"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="Запись_НастройкиТопикаУправлениеПоиском" id="74">
+												<AdditionSource>
+													<Item>Запись_НастройкиТопика</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="Запись_НастройкиТопикаУправлениеПоискомКонтекстноеМеню" id="75"/>
+												<ExtendedTooltip name="Запись_НастройкиТопикаУправлениеПоискомРасширеннаяПодсказка" id="76"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="Запись_НастройкиТопикаKey" id="77">
+													<DataPath>Запись_НастройкиТопика.Key</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Запись_НастройкиТопикаKeyКонтекстноеМеню" id="78"/>
+													<ExtendedTooltip name="Запись_НастройкиТопикаKeyРасширеннаяПодсказка" id="79"/>
+												</InputField>
+												<InputField name="Запись_НастройкиТопикаValue" id="80">
+													<DataPath>Запись_НастройкиТопика.Value</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Запись_НастройкиТопикаValueКонтекстноеМеню" id="81"/>
+													<ExtendedTooltip name="Запись_НастройкиТопикаValueРасширеннаяПодсказка" id="82"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаЗаписьПраво" id="138">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запись право</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа запись право</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗаписьПравоРасширеннаяПодсказка" id="139"/>
+									<ChildItems>
+										<CommandBar name="ГруппаКомандыЗапись" id="146">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа команды запись</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа команды запись</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ExtendedTooltip name="ГруппаКомандыЗаписьРасширеннаяПодсказка" id="147"/>
+											<ChildItems>
+												<Button name="ОтправитьЗаявки" id="150">
+													<Type>CommandBarButton</Type>
+													<CommandName>Form.Command.ОтправитьЗаявки</CommandName>
+													<ExtendedTooltip name="ОтправитьЗаявкиРасширеннаяПодсказка" id="151"/>
+												</Button>
+											</ChildItems>
+										</CommandBar>
+										<InputField name="Адрес_Запись" id="140">
+											<DataPath>Адрес_Запись</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="Адрес_ЗаписьКонтекстноеМеню" id="141"/>
+											<ExtendedTooltip name="Адрес_ЗаписьРасширеннаяПодсказка" id="142"/>
+										</InputField>
+										<InputField name="Топик_Запись" id="143">
+											<DataPath>Топик_Запись</DataPath>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="Топик_ЗаписьКонтекстноеМеню" id="144"/>
+											<ExtendedTooltip name="Топик_ЗаписьРасширеннаяПодсказка" id="145"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.РаботаСKafkaЧерезВК</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Чтение_НастройкиГлобальные" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Чтение глобальные настройки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Чтение_НастройкиГлобальные</Field>
+			</Save>
+			<Columns>
+				<Column name="Key" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Key</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Value" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Value</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Запись_НастройкиГлобальные" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запись настройки глобальные</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Запись_НастройкиГлобальные</Field>
+			</Save>
+			<Columns>
+				<Column name="Key" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Key</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Value" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Value</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Чтение_НастройкиТопика" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Чтение настройки топика</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Чтение_НастройкиТопика</Field>
+			</Save>
+			<Columns>
+				<Column name="Key" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Key</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Value" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Value</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Запись_НастройкиТопика" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запись настройки топика</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Запись_НастройкиТопика</Field>
+			</Save>
+			<Columns>
+				<Column name="Key" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Key</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Value" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Value</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="чслТаймаутПоУмолчанию" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таймаут по умолчанию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>чслТаймаутПоУмолчанию</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="чслПрочитатьКоличество_Чтение" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать количество чтение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>чслПрочитатьКоличество_Чтение</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="тзТопики_Чтение" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Топики чтение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>тзТопики_Чтение</Field>
+			</Save>
+			<Columns>
+				<Column name="Topic" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Topic</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Адрес_Чтение" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес чтение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Адрес_Чтение</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Адрес_Запись" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес запись</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Адрес_Запись</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="GroupID_Чтение" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Group ID чтение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>GroupID_Чтение</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Топик_Запись" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Топик запись</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Топик_Запись</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Раздел_Запись" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Раздел запись</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Раздел_Запись</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="тзДанные_Чтение" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запись настройки топика</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Key" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Key</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Value" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Value</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="тзТопикиРазделы_Чтение" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подписки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>тзТопикиРазделы_Чтение</Field>
+			</Save>
+			<Columns>
+				<Column name="Topic" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Topic</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Offset" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Offset</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Partition" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Partition</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПодпискаТопики_Чтение" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подписка топики чтение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ПодпискаТопики_Чтение</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПолучитьЗаявки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить заявки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить заявки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьЗаявки</Action>
+		</Command>
+		<Command name="ОтправитьЗаявки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить заявки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить заявки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьЗаявки</Action>
+		</Command>
+		<Command name="СохранитьНастройки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройки</Action>
+		</Command>
+	</Commands>
+</Form>
